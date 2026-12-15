@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anuj Kumar Patel | Academic & Technical Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Merriweather for Academic Authority -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Crisp Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            950: '#071324',
+                            900: '#0B1D3A',
+                            800: '#132D56',
+                            700: '#1D427C',
+                            100: '#E6ECF5',
+                            50: '#F2F5FA'
+                        },
+                        offwhite: {
+                            50: '#FDFCFB',
+                            100: '#F8F7F4',
+                            200: '#EFECE6',
+                            300: '#E2DDD3'
+                        },
+                        gold: {
+                            500: '#C59B27',
+                            600: '#A8811A'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-offwhite-100 text-navy-900 font-sans antialiased selection:bg-navy-900 selection:text-offwhite-50">
+
+    <!-- Top Academic Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-navy-900/95 backdrop-blur-md text-offwhite-50 border-b border-navy-800 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Brand / Academic Monogram -->
+                <a href="#top" class="flex items-center gap-3 group">
+                    <div class="w-9 h-9 rounded-lg bg-offwhite-50 text-navy-900 font-serif font-bold flex items-center justify-center text-sm tracking-tighter shadow-inner group-hover:bg-gold-500 group-hover:text-white transition-colors">
+                        AKP
+                    </div>
+                    <div>
+                        <span class="font-serif font-bold text-base sm:text-lg tracking-tight block leading-none">Anuj Kumar Patel</span>
+                        <span class="text-[11px] text-navy-100/80 uppercase tracking-widest hidden sm:block mt-0.5">B.Tech CSE &bull; Full-Stack & AI</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Section Links -->
+                <nav class="hidden md:flex items-center space-x-7 text-sm font-medium">
+                    <a href="#projects-skills" class="text-offwhite-100/85 hover:text-white transition-colors py-1 border-b-2 border-transparent hover:border-gold-500">1. Projects &amp; Skills</a>
+                    <a href="#teaching-courses" class="text-offwhite-100/85 hover:text-white transition-colors py-1 border-b-2 border-transparent hover:border-gold-500">2. Teaching &amp; Courses</a>
+                    <a href="#institutional-contributions" class="text-offwhite-100/85 hover:text-white transition-colors py-1 border-b-2 border-transparent hover:border-gold-500">3. Institutional Contributions</a>
+                </nav>
+
+                <!-- Primary CTA Button & Mobile Menu Toggle -->
+                <div class="flex items-center gap-2">
+                    <button onclick="openConnectModal()" class="inline-flex items-center gap-2 bg-offwhite-50 text-navy-900 hover:bg-gold-500 hover:text-white font-semibold text-xs sm:text-sm px-4 py-2 rounded-lg shadow transition-all duration-200 cursor-pointer">
+                        <i class="fa-solid fa-paper-plane text-xs"></i>
+                        <span>Connect With Me</span>
+                    </button>
+                    <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg text-offwhite-100 hover:bg-navy-800 focus:outline-none" aria-label="Toggle Menu">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobileMenu" class="hidden md:hidden bg-navy-950 border-t border-navy-800 px-4 pt-2 pb-4 space-y-1">
+            <a href="#projects-skills" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-offwhite-100 hover:bg-navy-800">1. Projects &amp; Skills</a>
+            <a href="#teaching-courses" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-offwhite-100 hover:bg-navy-800">2. Teaching &amp; Courses</a>
+            <a href="#institutional-contributions" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-offwhite-100 hover:bg-navy-800">3. Institutional Contributions</a>
+        </div>
+    </header>
+
+    <!-- Hero & Academic Profile Banner -->
+    <section id="top" class="bg-navy-900 text-offwhite-50 border-b-4 border-gold-500">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                <!-- Left Profile Summary -->
+                <div class="lg:col-span-8 space-y-5">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-navy-800 border border-navy-700 text-xs font-medium text-navy-100">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span>Final-Year B.Tech CSE (2023–2027) &bull; Columbia Institute of Engineering &amp; Technology, Raipur</span>
+                    </div>
+
+                    <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-tight">
+                        Anuj Kumar Patel
+                    </h1>
+
+                    <p class="text-base sm:text-lg font-medium text-gold-500">
+                        Full-Stack Web Developer (MERN) &bull; Deep Learning Researcher &bull; Academic Coordinator
+                    </p>
+
+                    <p class="text-sm sm:text-base text-offwhite-100/90 leading-relaxed max-w-3xl">
+                        Computer Science undergraduate and full-stack technologist bridging scalable MERN web architectures with applied deep learning. Experienced in building high-accuracy image forensics models (EfficientNet), civic-focused agricultural portals, and automated institutional event management systems with role-based access control.
+                    </p>
+
+                    <!-- Action Row -->
+                    <div class="pt-2 flex flex-wrap items-center gap-3 sm:gap-4">
+                        <button onclick="openConnectModal()" class="inline-flex items-center gap-2.5 bg-gold-500 hover:bg-gold-600 text-navy-950 font-bold text-sm px-6 py-3 rounded-xl shadow-lg hover:shadow-xl transition-all duration-200 cursor-pointer">
+                            <i class="fa-solid fa-handshake-angle"></i>
+                            <span>Connect With Me</span>
+                        </button>
+
+                        <a href="https://github.com/anujakshanshkumar" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-navy-800 hover:bg-navy-700 text-offwhite-50 border border-navy-700 font-medium text-sm px-5 py-3 rounded-xl transition-colors">
+                            <i class="fa-brands fa-github text-base"></i>
+                            <span>github.com/anujakshanshkumar</span>
+                        </a>
+
+                        <a href="https://linkedin.com/in/anujakshanshkumar" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-navy-800 hover:bg-navy-700 text-offwhite-50 border border-navy-700 font-medium text-sm px-5 py-3 rounded-xl transition-colors">
+                            <i class="fa-brands fa-linkedin text-base"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Academic Quick-Facts Card -->
+                <div class="lg:col-span-4">
+                    <div class="bg-navy-950/80 border border-navy-800 rounded-2xl p-6 shadow-xl space-y-4">
+                        <div class="flex items-center justify-between border-b border-navy-800 pb-3">
+                            <span class="text-xs uppercase tracking-wider font-semibold text-navy-100/70">Academic Dossier</span>
+                            <span class="text-xs font-mono text-gold-500">7th Semester</span>
+                        </div>
+
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-graduation-cap text-gold-500 mt-1 w-4"></i>
+                                <div>
+                                    <p class="font-semibold text-white">B.Tech, Computer Science &amp; Eng.</p>
+                                    <p class="text-xs text-offwhite-200/80">CIET Raipur (2023 – 2027)</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-microchip text-gold-500 mt-1 w-4"></i>
+                                <div>
+                                    <p class="font-semibold text-white">Research &amp; Dev Focus</p>
+                                    <p class="text-xs text-offwhite-200/80">Deepfake Forensics, MERN, Civic Tech</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-location-dot text-gold-500 mt-1 w-4"></i>
+                                <div>
+                                    <p class="font-semibold text-white">Location</p>
+                                    <p class="text-xs text-offwhite-200/80">Raipur, Chhattisgarh, India</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-envelope text-gold-500 mt-1 w-4"></i>
+                                <div>
+                                    <p class="font-semibold text-white">Direct Correspondence</p>
+                                    <p class="text-xs text-offwhite-200/80 break-all">anujavinashkumar@gmail.com</p>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <!-- Quick Navigation Pills inside Hero Card -->
+                        <div class="pt-3 border-t border-navy-800 grid grid-cols-3 gap-2 text-center">
+                            <a href="#projects-skills" class="bg-navy-900 hover:bg-navy-800 rounded-lg py-2 px-1 transition-colors">
+                                <span class="block text-base font-bold text-white">03</span>
+                                <span class="text-[10px] text-navy-100/75 uppercase">Core Repos</span>
+                            </a>
+                            <a href="#teaching-courses" class="bg-navy-900 hover:bg-navy-800 rounded-lg py-2 px-1 transition-colors">
+                                <span class="block text-base font-bold text-white">05</span>
+                                <span class="text-[10px] text-navy-100/75 uppercase">Certifications</span>
+                            </a>
+                            <a href="#institutional-contributions" class="bg-navy-900 hover:bg-navy-800 rounded-lg py-2 px-1 transition-colors">
+                                <span class="block text-base font-bold text-white">3 Yrs</span>
+                                <span class="text-[10px] text-navy-100/75 uppercase">Class Rep</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Portfolio Container -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-20">
+
+        <!-- =====================================================================
+             SECTION 1: PROJECTS & SKILLS
+             ===================================================================== -->
+        <section id="projects-skills" class="scroll-mt-24 space-y-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between border-b-2 border-navy-900/15 pb-4 gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-navy-700">Section 01</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900 mt-1">Projects &amp; Technical Skills</h2>
+                </div>
+                <!-- Interactive Domain Filter -->
+                <div class="flex flex-wrap gap-2" role="group" aria-label="Filter projects">
+                    <button onclick="filterProjects('all', this)" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-navy-900 text-offwhite-50 transition-colors cursor-pointer">
+                        All Projects (3)
+                    </button>
+                    <button onclick="filterProjects('ai', this)" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-offwhite-200 text-navy-900 hover:bg-navy-100 transition-colors cursor-pointer">
+                        AI &amp; Deep Learning
+                    </button>
+                    <button onclick="filterProjects('fullstack', this)" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-offwhite-200 text-navy-900 hover:bg-navy-100 transition-colors cursor-pointer">
+                        Full-Stack &amp; Civic Web
+                    </button>
+                </div>
+            </div>
+
+            <!-- GitHub Featured Repositories Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="projectsGrid">
+                <!-- Project 1: Pramaan-AI -->
+                <article data-category="ai" class="project-card bg-offwhite-50 border border-offwhite-300 rounded-2xl p-6 shadow-sm hover:shadow-md hover:border-navy-700/40 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-semibold bg-navy-50 text-navy-800 border border-navy-100">
+                                <i class="fa-solid fa-brain text-navy-700"></i> Deep Learning
+                            </span>
+                            <span class="text-xs font-medium text-slate-500">Team of 2 &bull; DL Trainer</span>
+                        </div>
+
+                        <h3 class="font-serif text-lg font-bold text-navy-900 mb-2">
+                            Image Authenticity Detector (Pramaan-AI)
+                        </h3>
+
+                        <p class="text-sm text-slate-700 leading-relaxed mb-4">
+                            Trained an EfficientNet-based deep learning architecture to classify imagery as authentic or AI-generated/manipulated, directly addressing deepfake and digital media fraud.
+                        </p>
+
+                        <ul class="space-y-2 text-xs text-slate-700 mb-5 bg-offwhite-100 p-3.5 rounded-xl border border-offwhite-200">
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-navy-800 mt-0.5"></i>
+                                <span>Achieved <strong>80% test accuracy</strong> across an 80,000-image public Kaggle benchmark dataset.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-navy-800 mt-0.5"></i>
+                                <span>Computes percentage likelihood of manipulation per image for interpretable verification.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-4 border-t border-offwhite-200 space-y-3">
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2 py-0.5 text-[11px] font-medium bg-navy-900/5 text-navy-900 rounded">Python</span>
+                            <span class="px-2 py-0.5 text-[11px] font-medium bg-navy-900/5 text-navy-900 rounded">TensorFlow</span>
+                            <span class="px-2 py-0.5 text-[11px] font-medium bg-navy-900/5 text-navy-900 rounded">Keras</span>
+                            <span class="px-2 py-0.5 text-[11px] font-medium bg-navy-900/5 text-navy-900 rounded">EfficientNet</span>
+                        </div>
+                        <a href="https://github.com/anujakshanshkumar/Pramaan-AI" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-3.5 py-2 rounded-lg bg-navy-900 hover:bg-navy-800 text-offwhite-50 text-xs font-semibold transition-colors">
+                            <span>View Repository (Pramaan-AI)</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 2: AgriSolution -->
+                <article data-category="fullstack ai" class="project-card bg-offwhite-50 border border-offwhite-300 rounded-2xl p-6 shadow-sm hover:shadow-md hover:border-navy-700/40 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-semibold bg-navy-50 text-navy-800 border border-navy-100">
+                                <i class="fa-solid fa-seedling text-navy-700"></i> Civic Full-Stack &amp; ML
+                            </span>
+                            <span class="text-xs font-medium text-slate-500">Team of 4 &bull; Frontend &amp; ML</span>
+                        </div>
+
+                        <h3 class="font-serif text-lg font-bold text-navy-900 mb-2">
+                            One Stop Agriculture Solution Portal
+                        </h3>
+
+                        <p class="text-sm text-slate-700 leading-relaxed mb-4">
+                            Unified farmer-centric web portal aggregating agricultural government schemes, subsidies, and multi-portal applications into a single accessible interface.
+                        </p>
+
+                        <ul class="space-y-2 text-xs text-slate-700 mb-5 bg-offwhite-100 p-3.5 rounded-xl border border-offwhite-200">
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-navy-800 mt-0.5"></i>
+                                <span>Built regional Chhattisgarh agriculture knowledge repository for localized crop guidance.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-navy-800 mt-0.5"></i>
+                                <span>Engineered feature extraction pipelines for an ML-based plant disease &amp; medicine advisor.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-4 border-t border-offwhite-200 space-y-3">
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2 py-0.5 text-[11px] font-medium bg-navy-900/5 text-navy-900 rounded">Node.js</span>
+                            <span class="px-2 py-0.5 text-[11px] font-medium bg-navy-900/5 text-navy-900 rounded">EJS</span>
+                            <span class="px-2 py-0.5 text-[11px] font-medium bg-navy-900/5 text-navy-900 rounded">MongoDB</span>
+                            <span class="px-2 py-0.5 text-[11px] font-medium bg-navy-900/5 text-navy-900 rounded">Scikit-learn</span>
+                        </div>
+                        <a href="https://github.com/anujakshanshkumar/AgriSolution" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-3.5 py-2 rounded-lg bg-navy-900 hover:bg-navy-800 text-offwhite-50 text-xs font-semibold transition-colors">
+                            <span>View Repository (AgriSolution)</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 3: UtsavFest -->
+                <article data-category="fullstack" class="project-card bg-offwhite-50 border border-offwhite-300 rounded-2xl p-6 shadow-sm hover:shadow-md hover:border-navy-700/40 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-semibold bg-navy-50 text-navy-800 border border-navy-100">
+                                <i class="fa-solid fa-server text-navy-700"></i> Enterprise Web App
+                            </span>
+                            <span class="text-xs font-medium text-slate-500">Team of 2 &bull; Backend &amp; QA</span>
+                        </div>
+
+                        <h3 class="font-serif text-lg font-bold text-navy-900 mb-2">
+                            Centralised University Event Platform (UtsavFest)
+                        </h3>
+
+                        <p class="text-sm text-slate-700 leading-relaxed mb-4">
+                            End-to-end institutional platform to organize, govern, and audit cultural and academic events with granular RBAC for Students, Faculty, Coordinators, and Admins.
+                        </p>
+
+                        <ul class="space-y-2 text-xs text-slate-700 mb-5 bg-offwhite-100 p-3.5 rounded-xl border border-offwhite-200">
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-navy-800 mt-0.5"></i>
+                                <span>Automated intra- and inter-university registration alerts via <strong>WhatsApp &amp; Mail APIs</strong>.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-navy-800 mt-0.5"></i>
+                                <span>Built integrated faculty quiz/assessment module architected to scale to corporate institutions.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-4 border-t border-offwhite-200 space-y-3">
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2 py-0.5 text-[11px] font-medium bg-navy-900/5 text-navy-900 rounded">Node.js</span>
+                            <span class="px-2 py-0.5 text-[11px] font-medium bg-navy-900/5 text-navy-900 rounded">EJS</span>
+                            <span class="px-2 py-0.5 text-[11px] font-medium bg-navy-900/5 text-navy-900 rounded">MongoDB</span>
+                            <span class="px-2 py-0.5 text-[11px] font-medium bg-navy-900/5 text-navy-900 rounded">WhatsApp/Mail API</span>
+                        </div>
+                        <a href="https://github.com/anujakshanshkumar/UtsavFest" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-3.5 py-2 rounded-lg bg-navy-900 hover:bg-navy-800 text-offwhite-50 text-xs font-semibold transition-colors">
+                            <span>View Repository (UtsavFest)</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Technical Skills Matrix -->
+            <div class="bg-offwhite-50 border border-offwhite-300 rounded-2xl p-6 sm:p-8 shadow-sm">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-8 h-8 rounded-lg bg-navy-900 text-offwhite-50 flex items-center justify-center text-sm">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-lg font-bold text-navy-900">Technical Competencies &amp; Stack</h3>
+                        <p class="text-xs text-slate-600">Core programming languages, frameworks, AI tooling, and architectural strengths</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <!-- Category 1 -->
+                    <div class="bg-offwhite-100 rounded-xl p-4 border border-offwhite-200">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-navy-800 mb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-code text-gold-600"></i> Languages
+                        </h4>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">Java</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">Python</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">JavaScript (ES6+)</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">C</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">HTML5</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">CSS3</span>
+                        </div>
+                    </div>
+
+                    <!-- Category 2 -->
+                    <div class="bg-offwhite-100 rounded-xl p-4 border border-offwhite-200">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-navy-800 mb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-cubes text-gold-600"></i> Frameworks &amp; ML
+                        </h4>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">Node.js</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">Express.js</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">React.js</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">EJS</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">TensorFlow</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">Keras</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">Scikit-learn</span>
+                        </div>
+                    </div>
+
+                    <!-- Category 3 -->
+                    <div class="bg-offwhite-100 rounded-xl p-4 border border-offwhite-200">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-navy-800 mb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-database text-gold-600"></i> Data, Cloud &amp; Tools
+                        </h4>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">MongoDB</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">Git &amp; GitHub</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">Basic AWS</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">Web Deployment</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">Generative AI Graphics</span>
+                        </div>
+                    </div>
+
+                    <!-- Category 4 -->
+                    <div class="bg-offwhite-100 rounded-xl p-4 border border-offwhite-200">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-navy-800 mb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-shield-halved text-gold-600"></i> Security &amp; Architecture
+                        </h4>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">Deep Learning</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">Image Classification</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">Cybersecurity Basics</span>
+                            <span class="px-2.5 py-1 bg-white border border-offwhite-300 rounded-md text-xs font-medium text-navy-900">REST APIs &amp; RBAC</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 2: TEACHING AND COURSES
+             ===================================================================== -->
+        <section id="teaching-courses" class="scroll-mt-24 space-y-8">
+            <div class="border-b-2 border-navy-900/15 pb-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-navy-700">Section 02</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900 mt-1">Teaching, Coursework &amp; Certifications</h2>
+                <p class="text-sm text-slate-600 mt-1">Formal undergraduate curriculum, specialized technical certifications, and peer-mentoring initiatives.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Left Column: Academic Curriculum & Peer Instruction (7 Cols) -->
+                <div class="lg:col-span-7 space-y-5">
+                    <div class="bg-offwhite-50 border border-offwhite-300 rounded-2xl p-6 shadow-sm">
+                        <div class="flex items-start justify-between gap-4 mb-4">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-gold-600">Undergraduate Degree Program</span>
+                                <h3 class="font-serif text-xl font-bold text-navy-900 mt-0.5">Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</h3>
+                                <p class="text-sm font-medium text-navy-700">Columbia Institute of Engineering &amp; Technology, Raipur</p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-navy-900 text-offwhite-50 text-xs font-semibold whitespace-nowrap">
+                                2023 – 2027
+                            </span>
+                        </div>
+
+                        <p class="text-sm text-slate-700 leading-relaxed mb-4">
+                            Currently in the 7th Semester, focusing on full-stack web engineering, artificial intelligence, and system security while actively facilitating academic peer-learning sessions and faculty-student coursework alignment.
+                        </p>
+
+                        <!-- Core Academic Courses Grid -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                            <div class="p-3.5 rounded-xl bg-offwhite-100 border border-offwhite-200">
+                                <p class="text-xs font-bold text-navy-900">Web Technologies &amp; Full-Stack Lab</p>
+                                <p class="text-xs text-slate-600 mt-1">HTML5, CSS3, JavaScript, Node.js, RESTful Services, and Database Connectivity.</p>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-offwhite-100 border border-offwhite-200">
+                                <p class="text-xs font-bold text-navy-900">Artificial Intelligence &amp; Machine Learning</p>
+                                <p class="text-xs text-slate-600 mt-1">Neural Networks, Computer Vision (EfficientNet), Feature Engineering &amp; Classification.</p>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-offwhite-100 border border-offwhite-200">
+                                <p class="text-xs font-bold text-navy-900">Object-Oriented &amp; Structured Programming</p>
+                                <p class="text-xs text-slate-600 mt-1">Core Java architecture, algorithmic problem solving in C, and data structures.</p>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-offwhite-100 border border-offwhite-200">
+                                <p class="text-xs font-bold text-navy-900">Information Security &amp; Network Protocols</p>
+                                <p class="text-xs text-slate-600 mt-1">Role-based authentication, cybersecurity fundamentals, and secure API integration.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Prior Academic Foundation -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="bg-offwhite-50 border border-offwhite-300 rounded-xl p-4 flex items-center justify-between">
+                            <div>
+                                <p class="text-xs font-bold uppercase text-navy-700">Higher Secondary (Class XII)</p>
+                                <p class="text-sm font-semibold text-navy-900 mt-0.5">UP Board &bull; Second Division</p>
+                            </div>
+                            <span class="text-xs font-mono font-bold bg-navy-50 text-navy-900 px-2.5 py-1 rounded">2022</span>
+                        </div>
+                        <div class="bg-offwhite-50 border border-offwhite-300 rounded-xl p-4 flex items-center justify-between">
+                            <div>
+                                <p class="text-xs font-bold uppercase text-navy-700">Secondary School (Class X)</p>
+                                <p class="text-sm font-semibold text-navy-900 mt-0.5">UP Board &bull; First Division</p>
+                            </div>
+                            <span class="text-xs font-mono font-bold bg-navy-50 text-navy-900 px-2.5 py-1 rounded">2020</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Specialized Training & Certifications (5 Cols) -->
+                <div class="lg:col-span-5">
+                    <div class="bg-navy-900 text-offwhite-50 rounded-2xl p-6 shadow-md h-full flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2.5 mb-5 border-b border-navy-800 pb-3">
+                                <i class="fa-solid fa-certificate text-gold-500 text-lg"></i>
+                                <h3 class="font-serif text-lg font-bold">Verified Training &amp; Courses</h3>
+                            </div>
+
+                            <ul class="space-y-4">
+                                <li class="flex items-start gap-3.5">
+                                    <span class="w-7 h-7 rounded-lg bg-navy-800 border border-navy-700 text-gold-500 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">01</span>
+                                    <div>
+                                        <p class="font-semibold text-sm text-white">MERN Stack Development</p>
+                                        <p class="text-xs text-offwhite-200/80">Apna College</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3.5">
+                                    <span class="w-7 h-7 rounded-lg bg-navy-800 border border-navy-700 text-gold-500 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">02</span>
+                                    <div>
+                                        <p class="font-semibold text-sm text-white">Artificial Intelligence &amp; Machine Learning</p>
+                                        <p class="text-xs text-offwhite-200/80">International Institute of Information Technology (IIIT)</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3.5">
+                                    <span class="w-7 h-7 rounded-lg bg-navy-800 border border-navy-700 text-gold-500 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">03</span>
+                                    <div>
+                                        <p class="font-semibold text-sm text-white">Basic Professional Cyber Security</p>
+                                        <p class="text-xs text-offwhite-200/80">Ecole Sup&eacute;rieure Robert de Sorbon</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3.5">
+                                    <span class="w-7 h-7 rounded-lg bg-navy-800 border border-navy-700 text-gold-500 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">04</span>
+                                    <div>
+                                        <p class="font-semibold text-sm text-white">Core Java Programming</p>
+                                        <p class="text-xs text-offwhite-200/80">Rays IT &amp; Design World, Raipur</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3.5">
+                                    <span class="w-7 h-7 rounded-lg bg-navy-800 border border-navy-700 text-gold-500 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">05</span>
+                                    <div>
+                                        <p class="font-semibold text-sm text-white">Problem Solving in C</p>
+                                        <p class="text-xs text-offwhite-200/80">CodeChef</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-6 pt-4 border-t border-navy-800 text-xs text-offwhite-200/80 flex items-center gap-2">
+                            <i class="fa-solid fa-chalkboard-user text-gold-500"></i>
+                            <span>Built an integrated faculty quiz &amp; assessment module within UtsavFest to streamline academic testing.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 3: INSTITUTIONAL CONTRIBUTIONS
+             ===================================================================== -->
+        <section id="institutional-contributions" class="scroll-mt-24 space-y-8">
+            <div class="border-b-2 border-navy-900/15 pb-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-navy-700">Section 03</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900 mt-1">Institutional Contributions &amp; Leadership</h2>
+                <p class="text-sm text-slate-600 mt-1">Academic governance, campus digital infrastructure, placement volunteering, and student community leadership.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Contribution 1 -->
+                <div class="bg-offwhite-50 border border-offwhite-300 rounded-2xl p-6 shadow-sm flex gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-500 flex items-center justify-center text-xl shrink-0">
+                        <i class="fa-solid fa-users-rectangle"></i>
+                    </div>
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <h3 class="font-serif text-base sm:text-lg font-bold text-navy-900">3-Year Class Representative (CR)</h3>
+                            <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-navy-50 text-navy-800">Academic Governance</span>
+                        </div>
+                        <p class="text-sm text-slate-700 leading-relaxed">
+                            Served continuously for three academic years as the primary liaison bridging Computer Science students and department faculty—coordinating schedules, academic feedback, and curriculum resource distribution.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Contribution 2 -->
+                <div class="bg-offwhite-50 border border-offwhite-300 rounded-2xl p-6 shadow-sm flex gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-500 flex items-center justify-center text-xl shrink-0">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <h3 class="font-serif text-base sm:text-lg font-bold text-navy-900">Lead Organizer: Institutional Events</h3>
+                            <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-navy-50 text-navy-800">Campus Leadership</span>
+                        </div>
+                        <p class="text-sm text-slate-700 leading-relaxed">
+                            Spearheaded the planning, logistics, and execution of flagship college Freshers' and Farewell ceremonies, managing cross-functional student teams and institutional communications.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Contribution 3 -->
+                <div class="bg-offwhite-50 border border-offwhite-300 rounded-2xl p-6 shadow-sm flex gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-500 flex items-center justify-center text-xl shrink-0">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <h3 class="font-serif text-base sm:text-lg font-bold text-navy-900">Training &amp; Placement Cell Volunteer</h3>
+                            <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-navy-50 text-navy-800">Career Services</span>
+                        </div>
+                        <p class="text-sm text-slate-700 leading-relaxed">
+                            Actively supported institutional placement drives at Columbia Institute of Engineering &amp; Technology, assisting recruiters, coordinating candidate assessments, and facilitating smooth campus recruitment workflows.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Contribution 4 -->
+                <div class="bg-offwhite-50 border border-offwhite-300 rounded-2xl p-6 shadow-sm flex gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-500 flex items-center justify-center text-xl shrink-0">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <h3 class="font-serif text-base sm:text-lg font-bold text-navy-900">Campus Digital Automation &amp; Tooling</h3>
+                            <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-navy-50 text-navy-800">Institutional Tech</span>
+                        </div>
+                        <p class="text-sm text-slate-700 leading-relaxed">
+                            Engineered <em>UtsavFest</em> to digitize intra- and inter-university event registrations, automated WhatsApp/Email circulars, and faculty-administered online assessments while promoting cost-saving DIY web utilities.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Academic Footer -->
+    <footer class="bg-navy-950 text-offwhite-200 border-t border-navy-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="text-center sm:text-left">
+                <p class="font-serif font-bold text-white text-base">Anuj Kumar Patel</p>
+                <p class="text-xs text-offwhite-200/70 mt-1">B.Tech Computer Science &amp; Engineering &bull; Columbia Institute of Engineering &amp; Technology, Raipur</p>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <button onclick="openConnectModal()" class="bg-offwhite-50 hover:bg-gold-500 text-navy-950 hover:text-white font-semibold text-xs px-4 py-2.5 rounded-lg transition-colors cursor-pointer">
+                    Connect With Me
+                </button>
+                <a href="https://github.com/anujakshanshkumar" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-9 h-9 rounded-lg bg-navy-900 hover:bg-navy-800 flex items-center justify-center text-offwhite-50 transition-colors">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/anujakshanshkumar" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-9 h-9 rounded-lg bg-navy-900 hover:bg-navy-800 flex items-center justify-center text-offwhite-50 transition-colors">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         INTERACTIVE 'CONNECT WITH ME' MODAL
+         ===================================================================== -->
+    <div id="connectModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-950/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="bg-offwhite-50 border border-offwhite-300 rounded-2xl max-w-lg w-full shadow-2xl overflow-hidden animate-[fadeIn_0.2s_ease-out]">
+            <!-- Modal Header -->
+            <div class="bg-navy-900 text-offwhite-50 px-6 py-4 flex items-center justify-between border-b-2 border-gold-500">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-address-card text-gold-500"></i>
+                    <h3 id="modalTitle" class="font-serif font-bold text-lg">Connect With Anuj Kumar Patel</h3>
+                </div>
+                <button onclick="closeConnectModal()" class="w-8 h-8 rounded-lg text-offwhite-200 hover:bg-navy-800 hover:text-white flex items-center justify-center transition-colors cursor-pointer" aria-label="Close modal">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="p-6 space-y-5">
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    Available for Full-Stack Web Development opportunities, AI/ML research collaborations, and academic technical inquiries.
+                </p>
+
+                <!-- Direct Contact Channels with One-Click Copy -->
+                <div class="space-y-2.5">
+                    <!-- Email Row -->
+                    <div class="flex items-center justify-between p-3 rounded-xl bg-offwhite-100 border border-offwhite-200">
+                        <div class="flex items-center gap-3 min-w-0">
+                            <div class="w-8 h-8 rounded-lg bg-navy-900 text-offwhite-50 flex items-center justify-center text-xs shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="truncate">
+                                <p class="text-[11px] font-semibold uppercase text-slate-500">Academic &amp; Work Email</p>
+                                <p id="emailText" class="text-xs sm:text-sm font-semibold text-navy-900 truncate">anujavinashkumar@gmail.com</p>
+                            </div>
+                        </div>
+                        <button onclick="copyContact('anujavinashkumar@gmail.com', 'Email')" class="px-3 py-1.5 rounded-lg bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-offwhite-300 text-xs font-semibold transition-colors shrink-0 cursor-pointer">
+                            <i class="fa-regular fa-copy mr-1"></i> Copy
+                        </button>
+                    </div>
+
+                    <!-- Phone Row -->
+                    <div class="flex items-center justify-between p-3 rounded-xl bg-offwhite-100 border border-offwhite-200">
+                        <div class="flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-navy-900 text-offwhite-50 flex items-center justify-center text-xs shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <p class="text-[11px] font-semibold uppercase text-slate-500">Direct Phone / WhatsApp</p>
+                                <p class="text-xs sm:text-sm font-semibold text-navy-900">+91 7317549567</p>
+                            </div>
+                        </div>
+                        <button onclick="copyContact('+91 7317549567', 'Phone number')" class="px-3 py-1.5 rounded-lg bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-offwhite-300 text-xs font-semibold transition-colors shrink-0 cursor-pointer">
+                            <i class="fa-regular fa-copy mr-1"></i> Copy
+                        </button>
+                    </div>
+
+                    <!-- Social Profile Links -->
+                    <div class="grid grid-cols-2 gap-2.5 pt-1">
+                        <a href="https://github.com/anujakshanshkumar" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 p-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-offwhite-50 text-xs font-semibold transition-colors">
+                            <i class="fa-brands fa-github text-sm"></i>
+                            <span>GitHub Profile</span>
+                        </a>
+                        <a href="https://linkedin.com/in/anujakshanshkumar" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 p-2.5 rounded-xl bg-navy-700 hover:bg-navy-800 text-offwhite-50 text-xs font-semibold transition-colors">
+                            <i class="fa-brands fa-linkedin text-sm"></i>
+                            <span>LinkedIn Profile</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Direct Message Form -->
+                <form id="connectForm" onsubmit="handleConnectSubmit(event)" class="pt-3 border-t border-offwhite-200 space-y-3">
+                    <p class="text-xs font-bold uppercase tracking-wider text-navy-900">Send a Quick Note</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <input type="text" id="senderName" required placeholder="Your Name / Institution" class="w-full px-3.5 py-2 rounded-lg bg-white border border-offwhite-300 text-xs sm:text-sm text-navy-900 focus:outline-none focus:border-navy-800">
+                        <input type="email" id="senderEmail" required placeholder="Your Email Address" class="w-full px-3.5 py-2 rounded-lg bg-white border border-offwhite-300 text-xs sm:text-sm text-navy-900 focus:outline-none focus:border-navy-800">
+                    </div>
+                    <textarea id="senderMessage" rows="2" required placeholder="Write a message regarding collaboration, roles, or academic projects..." class="w-full px-3.5 py-2 rounded-lg bg-white border border-offwhite-300 text-xs sm:text-sm text-navy-900 focus:outline-none focus:border-navy-800"></textarea>
+                    <button type="submit" class="w-full py-2.5 rounded-xl bg-gold-500 hover:bg-gold-600 text-navy-950 font-bold text-xs sm:text-sm shadow transition-colors cursor-pointer">
+                        Dispatch Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Non-intrusive Toast Notification -->
+    <div id="toastNotification" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 bg-navy-900 text-offwhite-50 border border-gold-500 px-4 py-3 rounded-xl shadow-xl text-xs sm:text-sm font-medium">
+        <i class="fa-solid fa-circle-check text-gold-500"></i>
+        <span id="toastMessage">Copied to clipboard!</span>
+    </div>
+
+    <!-- Interactive Portfolio Script -->
+    <script>
+        // Toggle mobile menu
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Filter Projects by Category
+        function filterProjects(category, btnElement) {
+            // Update active button styling
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('bg-navy-900', 'text-offwhite-50');
+                btn.classList.add('bg-offwhite-200', 'text-navy-900');
+            });
+            btnElement.classList.remove('bg-offwhite-200', 'text-navy-900');
+            btnElement.classList.add('bg-navy-900', 'text-offwhite-50');
+
+            // Show/hide project cards
+            const cards = document.querySelectorAll('.project-card');
+            cards.forEach(card => {
+                const categories = card.getAttribute('data-category').split(' ');
+                if (category === 'all' || categories.includes(category)) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // Open Connect With Me Modal
+        function openConnectModal() {
+            const modal = document.getElementById('connectModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Close Connect With Me Modal
+        function closeConnectModal() {
+            const modal = document.getElementById('connectModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        // Close modal when clicking backdrop
+        document.getElementById('connectModal').addEventListener('click', function (e) {
+            if (e.target === this) {
+                closeConnectModal();
+            }
+        });
+
+        // Close modal on Escape key
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') {
+                closeConnectModal();
+            }
+        });
+
+        // Copy contact info using execCommand fallback for iframe compatibility
+        function copyContact(text, label) {
+            const tempInput = document.createElement('input');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast(`${label} copied: ${text}`);
+            } catch (err) {
+                showToast(`Unable to copy automatically. Please copy manually.`);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // Handle Quick Note Submission
+        function handleConnectSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('senderName').value.trim();
+            document.getElementById('connectForm').reset();
+            closeConnectModal();
+            showToast(`Thank you, ${name}! Your message has been prepared for Anuj.`);
+        }
+
+        // Display Toast Notification
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toastNotification');
+            const toastMsg = document.getElementById('toastMessage');
+            toastMsg.textContent = message;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3500);
+        }
+    </script>
+</body>
+</html>
